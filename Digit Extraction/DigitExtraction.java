@@ -1,0 +1,17 @@
+class DigitExtraction{
+    public static void main(String[] args) {
+        int num =2345;
+        int rev=0;
+         
+        while (num>0) {
+            int sum=num%10;
+           rev=rev*10+sum;
+           num=num/10;
+        }
+        while(rev>0){
+            int sum=rev%10;
+            rev=rev/10;
+         System.out.print(sum+ " ");
+        }
+    }
+}
